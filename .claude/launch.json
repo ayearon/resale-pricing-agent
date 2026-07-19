@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "listings",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["scripts/serve_listings.py"],
+      "port": 8765
+    }
+  ]
+}

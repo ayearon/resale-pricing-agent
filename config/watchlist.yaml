@@ -1,0 +1,41 @@
+# Every scraper reads this file before running. Only brands/keywords listed
+# here get scraped — this keeps request volume low and keeps the comp
+# index scoped to things you actually care about.
+#
+# marketplaces: which sites to search for this entry (subset of
+#   depop, grailed, buyee)
+# sizes: optional. Leave empty to match any size.
+# max_price / min_price: optional filters applied at query time where the
+#   marketplace supports it, and post-filtered otherwise.
+
+watchlist:
+  - brand: "Rick Owens"
+    keywords: ["Rick Owens", "DRKSHDW"]
+    marketplaces: ["depop", "grailed", "buyee"]
+    sizes: []
+    min_price: null
+    max_price: null
+
+  - brand: "Balenciaga"
+    keywords: ["Balenciaga"]
+    marketplaces: ["depop", "grailed", "buyee"]
+    sizes: []
+    min_price: null
+    max_price: null
+
+  - brand: "Needles"
+    keywords: ["Needles track pants", "Needles Nepenthes"]
+    marketplaces: ["grailed", "buyee"]
+    sizes: ["M", "L"]
+    min_price: null
+    max_price: 300
+
+  - brand: "Hysteric Glamour"
+    keywords: ["Hysteric Glamour"]
+    marketplaces: ["depop", "grailed"]
+    sizes: []
+    min_price: null
+    max_price: null
+
+# Add your own entries above. `python scripts/run_depop_scrape.py` will pick
+# up any brand whose `marketplaces` list includes "depop".

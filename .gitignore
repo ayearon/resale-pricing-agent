@@ -1,0 +1,10 @@
+# Secrets — never commit; .env.example is the shareable template
+.env
+
+# Local database
+resale_agent.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
