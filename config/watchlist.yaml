@@ -7,32 +7,25 @@
 # sizes: optional. Leave empty to match any size.
 # max_price / min_price: optional filters applied at query time where the
 #   marketplace supports it, and post-filtered otherwise.
+#
+# keywords: list every spelling a brand is listed under. Two things matter
+# for Japanese brands:
+#   - Latin spelling varies by platform. Ne-net is indexed as "Ne-net"
+#     (hyphenated) on Grailed — searching "Nenet" there returns nothing.
+#   - Buyee is a Japanese site, so include the katakana brand name to reach
+#     listings that never use the Latin name (ネネット, ヒステリックグラマー).
 
 watchlist:
-  - brand: "Rick Owens"
-    keywords: ["Rick Owens", "DRKSHDW"]
+  - brand: "Nenet"
+    keywords: ["Ne-net", "Nenet", "ネネット"]
     marketplaces: ["depop", "grailed", "buyee"]
     sizes: []
     min_price: null
     max_price: null
-
-  - brand: "Balenciaga"
-    keywords: ["Balenciaga"]
-    marketplaces: ["depop", "grailed", "buyee"]
-    sizes: []
-    min_price: null
-    max_price: null
-
-  - brand: "Needles"
-    keywords: ["Needles track pants", "Needles Nepenthes"]
-    marketplaces: ["grailed", "buyee"]
-    sizes: ["M", "L"]
-    min_price: null
-    max_price: 300
 
   - brand: "Hysteric Glamour"
-    keywords: ["Hysteric Glamour"]
-    marketplaces: ["depop", "grailed"]
+    keywords: ["Hysteric Glamour", "ヒステリックグラマー"]
+    marketplaces: ["depop", "grailed", "buyee"]
     sizes: []
     min_price: null
     max_price: null
